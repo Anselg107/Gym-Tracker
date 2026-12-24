@@ -6,7 +6,7 @@ A dark, phone-friendly web app for losing fat and building lean muscle.
 
 ## What it does
 
-- **Food:** search 8,832 foods, type the grams, and see calories, protein, carbs, fat, fibre, sugar and sodium.
+- **Food:** search 8,832 foods, type the grams, and see calories, protein, carbs, fat, fibre, sugar and sodium. Choose with or without added sugar, in teaspoons.
 - **Targets:** daily calories and macros from weight, height, age and sex, for four goals: lose fat, lean build, maintain, build muscle. Also shows BMI and estimated body fat.
 - **Gym:** workout plans, sets with kg and reps, your last session, and a rest timer.
 - **Apple Watch and weight:** type in active calories, minutes and body weight. It does not sync with Apple Health.
