@@ -10,7 +10,7 @@
 <style>
 :root,:root[data-theme]{color-scheme:dark;--bg:#000;--card:#151517;--ink:#f4f4f5;--mut:#a1a1a8;--line:#2a2a2e;--soft:#242428;--red:#3ddc97;--blue:#3ddc97;--gold:#e8c468;--hot:#ff7a6b;--act:#5fe6ac;--sh:0 0 #0000}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip;padding-bottom:92px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(114px + env(safe-area-inset-bottom,0px))}
 h1,h2,h3,.num{font-weight:700;line-height:1.15;letter-spacing:-.02em;margin:0;font-variant-numeric:tabular-nums}h2{font-size:21px}h3{font-size:17px}
 p{margin:0}.mut{color:var(--mut);font-size:14px}.wrap{max-width:560px;margin:auto;padding-inline:max(16px,4vw)}[hidden]{display:none!important}
 button,input,select{font:inherit;color:inherit;min-height:46px;border-radius:12px}
@@ -42,7 +42,7 @@ fieldset{border:0;padding:0;margin:0}legend{font-size:14px;color:var(--mut);padd
 #rest{position:sticky;top:8px;z-index:2;background:#103d2a;color:var(--ink);border-radius:16px;padding:4px 14px;margin-bottom:12px}#rest button{background:none}
 .b14{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:5px;height:130px;position:relative;margin-top:16px;align-items:end}.b14 i{background:var(--red);border-radius:6px;display:block}.b14 i.ov{background:var(--hot)}.b14 u{position:absolute;left:0;right:0;border-top:2px dashed var(--mut)}
 .d14{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;text-align:center;font-size:13px;color:var(--mut);margin-top:4px}#wc{display:block;width:100%;height:200px;margin-top:10px}
-nav{position:fixed;inset:auto 0 0;background:#0b0b0c;border-top:1px solid var(--line);z-index:5;display:flex;justify-content:center;gap:4px;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px))}nav a{flex:1;max-width:130px;text-align:center;padding:12px 0;border-radius:12px;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px}nav a[aria-current]{color:var(--act);background:#0f2a1e}
+nav{position:fixed;inset:auto 0 0;background:#0b0b0c;border-top:1px solid var(--line);z-index:5;display:flex;justify-content:center;gap:4px;padding:8px 10px calc(28px + env(safe-area-inset-bottom,0px))}nav a{flex:1;max-width:130px;text-align:center;padding:12px 0;border-radius:12px;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px}nav a[aria-current]{color:var(--act);background:#0f2a1e}
 </style>
 <div id="msg" hidden><div class="wrap"><span id="msgt"></span><button id="retry" hidden>Try again</button></div></div>
 <main class="wrap" id="view"><p>Loading your log…</p></main>
@@ -53,7 +53,7 @@ dialog{border:0;padding:0;color:var(--ink);background:var(--card);width:min(520p
 #hits small,.it small{display:block;color:var(--mut);font-size:13px}.chips button{min-height:44px;font-size:14px;padding:0 12px}
 #amt4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center;margin-block:16px}#amt4 b{display:block;font-size:25px;line-height:1.2;font-weight:800}#grams{font-size:30px;font-weight:700;height:64px;text-align:center}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--soft);border-radius:14px;padding:4px;margin-top:16px}.seg button{background:none;color:var(--mut);border-radius:11px}.seg button[aria-pressed=true]{background:var(--red);color:#04150d}#tspr{margin-top:10px}#tspr input{width:68px;text-align:center;margin:0}#tspr button{width:46px;padding:0;font-size:20px}
-#toast{position:fixed;left:16px;right:16px;bottom:80px;z-index:9;max-width:440px;margin:auto;background:var(--ink);color:var(--bg);border-radius:16px;padding:4px 8px 4px 16px;min-height:52px}#toast button{background:none;color:inherit;text-decoration:underline}
+#toast{position:fixed;left:16px;right:16px;bottom:calc(100px + env(safe-area-inset-bottom,0px));z-index:9;max-width:440px;margin:auto;background:var(--ink);color:var(--bg);border-radius:16px;padding:4px 8px 4px 16px;min-height:52px}#toast button{background:none;color:inherit;text-decoration:underline}
 .sh form,.stack{display:grid;gap:12px}
 </style>
 <dialog id="dlg" aria-labelledby="dt"><div class="sh"><div class="row sp"><h2 id="dt">Add food</h2><button id="dx">Done</button></div>
