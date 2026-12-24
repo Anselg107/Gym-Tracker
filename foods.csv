@@ -91,8 +91,6 @@ tag,kcal,protein,fat,carbs,fiber,sugar,satfat,sodium_mg,portion1,grams1,portion2
 2,126,3,0.4,27.5,,,,,1 serving,160,,,"Basmati rice, cooked"
 2,166,10,5.5,19,,,,,1 serving,400,,,Chicken machboos
 2,189,9,9,18,,,,,1 serving,400,,,Lamb machboos
-2,158,9,5.5,18,,,,,1 serving,400,,,Chicken biryani
-2,182,9,8,18.5,,,,,1 serving,400,,,Lamb biryani
 2,168,11,6,17.5,,,,,1 serving,400,,,Chicken mandi
 2,189,10,9,17,,,,,1 serving,400,,,Lamb mandi
 2,164,10,5.5,18.5,,,,,1 serving,400,,,Chicken kabsa
@@ -101,13 +99,11 @@ tag,kcal,protein,fat,carbs,fiber,sugar,satfat,sodium_mg,portion1,grams1,portion2
 2,189,25,9,2,,,,,1 serving,150,,,"Chicken shawarma, meat only"
 2,166,26,6,2,,,,,1 serving,180,,,Shish tawook
 2,235,18,17,2.5,,,,,1 serving,150,,,Kofta kebab
-2,149,23,5,3,,,,,1 serving,180,,,Chicken tikka
 2,111,7,3,14,,,,,1 serving,250,,,Harees
 2,116,5,3.5,16,,,,,1 serving,250,,,Jareesh
 2,96,5.5,3.5,10.5,,,,,1 serving,350,,,Margoog
 2,190,5,6,29,,,,,1 serving,200,,,Balaleet
 2,240,9,12,24,,,,,1 serving,180,,,"Mutabbaq, meat"
-2,290,5.5,16,31,,,,,1 serving,60,,,"Samosa, vegetable"
 2,350,5,14,51,,,,,1 serving,80,,,Luqaimat
 2,340,6,16,43,,,,,1 serving,120,,,Kunafa with cheese
 2,232,5,12,26,,,,,1 serving,200,,,Umm Ali
@@ -123,14 +119,147 @@ tag,kcal,protein,fat,carbs,fiber,sugar,satfat,sodium_mg,portion1,grams1,portion2
 2,244,7.5,10.5,30,,,,,1 serving,230,,,Falafel sandwich
 2,140,2.5,6,19,,,,,1 serving,120,,,Stuffed vine leaves
 2,28,1.4,1.5,2.2,,,,,1 serving,200,,,Karak tea
-2,323,6.4,13,45,,,,,1 serving,80,,,Paratha
-2,294,9.5,7.5,47,,,,,1 serving,45,,,Chapati / roti
-2,108,5.5,3.5,13.5,,,,,1 serving,250,,,Dal tadka
-2,150,10.5,9.5,5.5,,,,,1 serving,250,,,Butter chicken
-2,140,6.5,10.5,5,,,,,1 serving,250,,,Palak paneer
-2,168,4,4,29,,,,,1 serving,100,,,"Dosa, plain"
 2,177,17,11,2.5,,,,,1 serving,200,,,Chicken adobo
 2,162,7.5,6,19.5,,,,,1 serving,350,,,Pad thai
+3,158,9,5.5,18,,,,,1 serving,400,,,Chicken biryani
+3,182,9,8,18.5,,,,,1 serving,400,,,Lamb biryani
+3,149,23,5,3,,,,,1 serving,180,,,Chicken tikka
+3,290,5.5,16,31,,,,,1 serving,60,,,"Samosa, vegetable"
+3,323,6.4,13,45,,,,,1 serving,80,,,Paratha
+3,294,9.5,7.5,47,,,,,1 serving,45,,,Chapati / roti
+3,108,5.5,3.5,13.5,,,,,1 serving,250,,,Dal tadka
+3,150,10.5,9.5,5.5,,,,,1 serving,250,,,Butter chicken
+3,140,6.5,10.5,5,,,,,1 serving,250,,,Palak paneer
+3,168,4,4,29,,,,,1 serving,100,,,"Dosa, plain"
+3,239,5.5,9,34,,,,,1 piece,120,,,Aloo paratha
+3,222,5.5,8,32,,,,,1 piece,120,,,Gobi paratha
+3,272,9,12,32,,,,,1 piece,120,,,Paneer paratha
+3,410,7,22,46,,,,,1 piece,25,,,Puri
+3,353,7.5,15,47,,,,,1 piece,90,,,Bhatura
+3,278,8,6,48,,,,,1 piece,90,,,Kulcha
+3,264,9.5,2,52,,,,,1 piece,60,,,Tandoori roti
+3,281,9,5,50,,,,,1 piece,50,,,Rumali roti
+3,274,11,6,44,,,,,1 piece,60,,,Missi roti
+3,256,8,4,47,,,,,1 piece,50,,,Bajra roti (millet)
+3,234,7,2.5,46,,,,,1 piece,50,,,Jowar roti (sorghum)
+3,347,7,15,46,,,,,1 piece,90,,,Kerala parotta (porotta)
+3,146,3,2.5,28,,,,,1 piece,70,,,Appam
+3,326,8,14,42,,,,,1 piece,45,,,Methi thepla
+3,120,4,0.5,25,,,,,1 piece,40,,,Idli
+3,198,4.5,7.5,28,,,,,1 piece,160,,,Masala dosa
+3,219,4.5,9,30,,,,,1 piece,110,,,Rava dosa
+3,177,5,5,28,,,,,1 piece,150,,,Uttapam
+3,292,9,16,28,,,,,1 piece,50,,,Medu vada
+3,135,3.5,5,19,,,,,1 serving,200,,,Upma
+3,157,3,5,25,,,,,1 serving,180,,,Poha
+3,138,4,5.5,18,,,,,1 serving,200,,,Ven pongal
+3,156,8,4,22,,,,,1 piece,100,,,Pesarattu (moong dosa)
+3,208,10,8,24,,,,,1 piece,80,,,Besan chilla
+3,208,2,8,32,,,,,1 serving,180,,,Sabudana khichdi
+3,164,7,4.5,24,,,,,1 piece,50,,,Dhokla
+3,134,2.5,0.5,30,,,,,1 piece,60,,,Idiyappam (string hoppers)
+3,178,3.5,4,32,,,,,1 serving,120,,,Puttu
+3,274,6.5,12,35,,,,,1 piece,150,,,Vada pav
+3,154,4,6,21,,,,,1 serving,350,,,Pav bhaji
+3,205,7,9,24,,,,,1 serving,300,,,Misal pav
+3,264,7,12,32,,,,,1 serving,350,,,Chole bhature
+3,60,2.5,1.8,8.5,,,,,1 serving,200,,,Sambar
+3,29,1,1,4,,,,,1 serving,200,,,Rasam
+3,132,5.5,6.5,13,,,,,1 serving,200,,,Dal makhani
+3,90,5,2.5,12,,,,,1 serving,200,,,"Moong dal, cooked"
+3,141,6,5,18,,,,,1 serving,200,,,"Chana masala (chole, chickpea curry)"
+3,128,6,4,17,,,,,1 serving,200,,,Rajma masala (kidney bean curry)
+3,113,3.5,7,9,,,,,1 serving,200,,,Kadhi pakora
+3,115,4,3,18,,,,,1 serving,250,,,Dal khichdi
+3,99,2.3,5.5,10,,,,,1 serving,150,,,Aloo gobi (potato cauliflower)
+3,109,3,5,13,,,,,1 serving,150,,,Aloo matar (potato peas)
+3,115,2.2,8,8.5,,,,,1 serving,150,,,Bhindi masala (okra)
+3,91,1.8,6,7.5,,,,,1 serving,150,,,Baingan bharta (eggplant)
+3,128,2,5.5,17.5,,,,,1 serving,150,,,Jeera aloo (cumin potato)
+3,138,2.5,8,14,,,,,1 serving,200,,,Dum aloo
+3,100,2.5,6,9,,,,,1 serving,200,,,Mixed vegetable curry
+3,133,3,9,10,,,,,1 serving,200,,,Vegetable korma
+3,196,5.5,14,12,,,,,1 serving,200,,,Malai kofta
+3,81,2,5,7,,,,,1 serving,100,,,Cabbage poriyal (thoran)
+3,104,2.2,7,8,,,,,1 serving,150,,,Avial
+3,286,19,22,3,,,,,1 serving,50,,,Paneer
+3,167,8,11,9,,,,,1 serving,200,,,Matar paneer
+3,208,8,16,8,,,,,1 serving,200,,,Shahi paneer
+3,215,8,17,7.5,,,,,1 serving,200,,,Paneer butter masala
+3,199,9,15,7,,,,,1 serving,200,,,Kadai paneer
+3,237,15,17,6,,,,,1 serving,150,,,Paneer tikka
+3,238,14,18,5,,,,,1 serving,150,,,Paneer bhurji
+3,214,10,14,12,,,,,1 serving,200,,,Chilli paneer
+3,117,10,5,8,,,,,1 serving,200,,,Soya chunks curry
+3,160,3,4,28,,,,,1 serving,200,,,Jeera rice
+3,151,3.5,5,23,,,,,1 serving,300,,,Vegetable biryani
+3,162,6,6,21,,,,,1 serving,350,,,Egg biryani
+3,148,3,4.5,24,,,,,1 serving,250,,,Vegetable pulao
+3,178,3,6,28,,,,,1 serving,200,,,Lemon rice
+3,190,3,6.5,30,,,,,1 serving,200,,,Tamarind rice (puliyodarai)
+3,108,3.3,3,17,,,,,1 serving,250,,,Curd rice
+3,188,3,8,26,,,,,1 serving,200,,,Coconut rice
+3,126,3.5,4,19,,,,,1 serving,300,,,Bisi bele bath
+3,168,3.5,5.5,26,,,,,1 serving,250,,,"Veg fried rice, Indo-Chinese"
+3,176,4.5,6.5,25,,,,,1 serving,250,,,"Hakka noodles, veg"
+3,136,13,7.5,4,,,,,1 serving,200,,,Chicken curry
+3,142,12,8,5.5,,,,,1 serving,250,,,Chicken tikka masala
+3,178,24,8,2.5,,,,,1 serving,180,,,Tandoori chicken
+3,155,14,9,4.5,,,,,1 serving,200,,,Kadai chicken
+3,182,13,12,5.5,,,,,1 serving,200,,,Chicken korma
+3,166,14,10,5,,,,,1 serving,200,,,Chicken Chettinad
+3,153,13,9,5,,,,,1 serving,200,,,Chicken vindaloo
+3,254,20,14,12,,,,,1 serving,150,,,Chicken 65
+3,194,16,10,10,,,,,1 serving,200,,,Chilli chicken
+3,182,19,10,4,,,,,1 serving,100,,,Chicken seekh kebab
+3,234,11,10,25,,,,,1 piece,200,,,Chicken kathi roll
+3,178,14,12,3.5,,,,,1 serving,200,,,Mutton curry
+3,191,15,13,3.5,,,,,1 serving,200,,,Mutton rogan josh
+3,188,14,12,6,,,,,1 serving,200,,,Keema matar (mince and peas)
+3,147,10,7,11,,,,,1 serving,250,,,Haleem
+3,127,12,7,4,,,,,1 serving,200,,,Fish curry
+3,154,11.5,10,4.5,,,,,1 serving,200,,,Goan fish curry with coconut
+3,220,20,12,8,,,,,1 serving,120,,,"Fish fry, masala"
+3,139,14,7,5,,,,,1 serving,200,,,Prawn masala
+3,136,8,9.5,4.5,,,,,1 serving,200,,,Egg curry
+3,177,11.5,13,3.5,,,,,1 serving,150,,,Egg bhurji
+3,348,8,20,34,,,,,1 serving,100,,,Onion pakora (bhaji)
+3,203,3.5,9,27,,,,,1 piece,70,,,Aloo tikki
+3,216,4,8,32,,,,,6 pieces,150,,,Pani puri (golgappa)
+3,237,5.5,7,38,,,,,1 serving,150,,,Bhel puri
+3,277,5,13,35,,,,,1 serving,150,,,Sev puri
+3,222,5,10,28,,,,,1 serving,200,,,Papdi chaat
+3,153,5.5,7,17,,,,,1 serving,150,,,Dahi vada
+3,424,7,24,45,,,,,1 piece,60,,,Kachori
+3,186,10,6,23,,,,,1 piece,30,,,"Chicken momos, steamed"
+3,499,8,27,56,,,,,1 piece,20,,,Murukku (chakli)
+3,570,15,38,42,,,,,1 serving,30,,,Sev / bhujia
+3,347,22,3,58,,,,,1 piece,10,,,"Papad, roasted"
+3,374,22,6,58,,,,,1 serving,30,,,Roasted chana
+3,54,3,2.5,5,,,,,1 serving,100,,,Raita
+3,69,3.5,4,4.7,,,,,1 serving,150,,,"Dahi (curd), full fat"
+3,212,3.5,18,9,,,,,1 serving,30,,,Coconut chutney
+3,41,2,0.6,7,,,,,1 serving,20,,,Mint chutney
+3,186,1.5,16,9,,,,,1 serving,15,,,Mango pickle
+3,323,5.5,13,46,,,,,1 piece,45,,,Gulab jamun
+3,381,3.5,15,58,,,,,1 piece,50,,,Jalebi
+3,178,4.5,1.8,36,,,,,1 piece,50,,,Rasgulla
+3,196,7,8.5,23,,,,,1 piece,60,,,Rasmalai
+3,136,3.8,4.5,20,,,,,1 serving,150,,,Rice kheer
+3,153,3,5,24,,,,,1 serving,150,,,Payasam
+3,216,3.5,10,28,,,,,1 serving,100,,,Gajar halwa (carrot)
+3,285,3,13,39,,,,,1 serving,100,,,Sooji halwa
+3,449,11,21,54,,,,,1 piece,15,,,Kaju katli
+3,470,9,26,50,,,,,1 piece,40,,,Besan ladoo
+3,420,5,20,55,,,,,1 piece,40,,,Motichoor ladoo
+3,520,6,32,52,,,,,1 piece,35,,,Mysore pak
+3,389,9,17,50,,,,,1 piece,30,,,Milk barfi
+3,211,5,11,23,,,,,1 piece,80,,,Kulfi
+3,28,1.4,1.5,2.2,,,,,1 cup,150,,,"Masala chai, no sugar"
+3,32,1.6,1.7,2.5,,,,,1 cup,150,,,"Filter coffee, no sugar"
+3,88,2.8,2.8,13,,,,,1 glass,250,,,Sweet lassi
+3,93,2.6,2.5,15,,,,,1 glass,250,,,Mango lassi
+3,18,1.1,0.8,1.7,,,,,1 glass,250,,,Chaas (spiced buttermilk)
 0,45,0.3,0.1,10.9,0.1,9.8,0,6,6.75 fl oz,200,8 fl oz,240,"Cranberry juice blend, 100% juice, bottled, with added vitamin C and calcium"
 0,24,0.4,0.1,5.4,,1.4,,29,1 tbsp,15,1 tsp,5.2,"Lemon juice from concentrate, bottled, CONCORD"
 0,17,0.5,0.1,5.7,0.7,1.6,0,26,1 tbsp,15,1 tsp,5,"Lemon juice from concentrate, bottled, REAL LEMON"

@@ -6,7 +6,7 @@ A dark, phone-friendly web app for losing fat and building lean muscle.
 
 ## What it does
 
-- **Food:** search 8,832 foods, type the grams, and see calories, protein, carbs, fat, fibre, sugar and sodium. Choose with or without added sugar, in teaspoons.
+- **Food:** search 8,961 foods, including 139 Indian dishes, type the grams, and see calories, protein, carbs, fat, fibre, sugar and sodium. Choose with or without added sugar, in teaspoons.
 - **Targets:** daily calories and macros from weight, height, age and sex, for four goals: lose fat, lean build, maintain, build muscle. Also shows BMI and estimated body fat.
 - **Gym:** workout plans, sets with kg and reps, your last session, and a rest timer.
 - **Apple Watch and weight:** type in active calories, minutes and body weight. It does not sync with Apple Health.
@@ -44,7 +44,7 @@ To move data between the two, use **Targets > Your data > Save notes file**, the
 
 ## Sources
 
-- Food values: USDA National Nutrient Database for Standard Reference, Release 28. The 43 rows with `tag` 2 (mostly Gulf, Arab and South Asian dishes) are estimates for typical recipes, not USDA data.
+- Food values: USDA National Nutrient Database for Standard Reference, Release 28. The 33 rows with `tag` 2 (mostly Gulf and Arab dishes) and the 139 rows with `tag` 3 (Indian dishes) are estimates for typical recipes, not USDA or laboratory data.
 - Calories: Mifflin-St Jeor formula. Body fat: US Navy tape method, or the Deurenberg formula from BMI.
 
 These are estimates, not medical advice.
